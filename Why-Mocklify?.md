@@ -1,5 +1,3 @@
-# Why Mocklify?
-
 Mock data is a crucial element in many aspects of software development. For example:
 
 - For passing into functions, classes or components when writing tests
